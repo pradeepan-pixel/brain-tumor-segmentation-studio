@@ -205,7 +205,9 @@ The predicted segmentation is used to determine whether a tumor is present and t
 
 # Results
 
-The model was evaluated on real BraTS2021 patient volumes using the trained checkpoint.
+Training used 184 BraTS2021 patients. The shipped checkpoint (`best.pth`, epoch 36) reached a **training Dice of about 0.85**, and about **0.86 Dice** on a sample held-out test patient (see `COMPLETEOVERVIEW.md`).
+
+The table below is **one example prediction** (a single patient, BraTS2021_00043), not an average over a test set.
 
 | Metric | Value |
 |---------|------:|
@@ -221,7 +223,7 @@ The model was evaluated on real BraTS2021 patient volumes using the trained chec
 | Tumor Volume | **109.504 ml** |
 | Confidence | **0.946** |
 
-> Example prediction from **BraTS2021_00043** using the trained model.
+> Single-case example: **BraTS2021_00043**. Scores on other patients vary.
 
 ---
 
